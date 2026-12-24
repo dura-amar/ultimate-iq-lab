@@ -1,0 +1,349 @@
+{
+  "book": "The Ultimate IQ Test Book",
+  "authors": [
+    "Philip Carter",
+    "Ken Russell"
+  ],
+  "test_number": 2,
+  "title": "Test Two",
+  "total_questions": 40,
+  "source": {
+    "question_pages_printed": "15–24",
+    "answer_pages_printed": "270–271",
+    "pdf_question_pages": "19–28",
+    "pdf_answer_pages": "275–276"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "category": "diagrammatic",
+      "prompt": "What comes next?",
+      "answer": "E",
+      "explanation": "The number of white dots increases by one each time, both vertically and horizontally, and all white dots are connected.",
+      "visual": true
+    },
+    {
+      "n": 2,
+      "category": "verbal",
+      "prompt": "Which four-letter word, when placed in the brackets, will complete a word on the left and start another word on the right? RAM (****) RIDGE",
+      "answer": "PART",
+      "explanation": "RAMPART and PARTRIDGE."
+    },
+    {
+      "n": 3,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing section?",
+      "answer": "B",
+      "explanation": "Lines across proceed +2, −3, +2; lines down proceed −3, +2, −3.",
+      "visual": true
+    },
+    {
+      "n": 4,
+      "category": "verbal",
+      "prompt": "ligno- is to wood as vitro- is to wool, glass, stone, water, or paper?",
+      "answer": "glass",
+      "explanation": "Vitro- relates to glass."
+    },
+    {
+      "n": 5,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "5",
+      "explanation": "(8 + 7) × 5 = 75.",
+      "visual": true
+    },
+    {
+      "n": 6,
+      "category": "verbal",
+      "prompt": "Solve the anagrams to find a well-known saying. (asserting craft) (hint of antic)",
+      "answer": "fact is stranger than fiction",
+      "explanation": "The anagrams resolve to “fact is stranger than fiction”."
+    },
+    {
+      "n": 7,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing figure?",
+      "answer": "B",
+      "explanation": "Black objects turn to white and vice versa.",
+      "visual": true
+    },
+    {
+      "n": 8,
+      "category": "numerical",
+      "prompt": "0, 4, 2, 6, 3, 7, 3.5, ? What number should replace the question mark?",
+      "answer": "7.5",
+      "explanation": "The sequence proceeds +4, ÷2, +4, ÷2, and so on."
+    },
+    {
+      "n": 9,
+      "category": "verbal",
+      "prompt": "Identify two words (one from each set) connected to LONGITUDE (degree, tropics, meridian) and LATITUDE (parallel, line, equinox).",
+      "answer": "meridian, parallel",
+      "explanation": "A meridian relates to longitude; a parallel relates to latitude."
+    },
+    {
+      "n": 10,
+      "category": "numerical",
+      "prompt": "Which is the missing section?",
+      "answer": "B",
+      "explanation": "In lines and columns, add the first three numbers to arrive at the fourth number.",
+      "visual": true
+    },
+    {
+      "n": 11,
+      "category": "verbal",
+      "prompt": "Which word in brackets is closest in meaning to MONITOR (observe, order, meddle, intrude, conclude)?",
+      "answer": "observe",
+      "explanation": "Monitor means observe."
+    },
+    {
+      "n": 12,
+      "category": "logical",
+      "prompt": "Which tile is incorrect, and which tile should replace it?",
+      "answer": "Tile 7; tile B",
+      "explanation": "Tile 7 is incorrect and should be replaced by tile B.",
+      "visual": true
+    },
+    {
+      "n": 13,
+      "category": "verbal",
+      "prompt": "Which two words are most opposite in meaning? liberty, frivolity, chastity, sobriety, irrationality, polarity",
+      "answer": "frivolity, sobriety",
+      "explanation": "Frivolity and sobriety are opposites."
+    },
+    {
+      "n": 14,
+      "category": "numerical",
+      "prompt": "Insert weights of 2, 3, 4 and 6 units so that the scales balance perfectly.",
+      "answer": "6 × 1 = 2 × 3; 7 × 8 = 56; 11 × 4 + 4 × 3 = 56",
+      "explanation": "The two sides balance at 56.",
+      "visual": true
+    },
+    {
+      "n": 15,
+      "category": "verbal",
+      "prompt": "The following clue leads to which pair of rhyming words? measure bulk of grass fodder",
+      "answer": "weigh hay",
+      "explanation": "“Weigh hay” rhymes with the clue phrase."
+    },
+    {
+      "n": 16,
+      "category": "spatial",
+      "prompt": "When the above is folded to form a cube, which is the only one that can be produced?",
+      "answer": "D",
+      "explanation": "The answer key gives D.",
+      "visual": true
+    },
+    {
+      "n": 17,
+      "category": "biology",
+      "prompt": "Which is the odd one out? femur, mandible, fibula, tibia, patella",
+      "answer": "mandible",
+      "explanation": "The mandible is the jaw bone; the others are bones in the leg."
+    },
+    {
+      "n": 18,
+      "category": "numerical",
+      "prompt": "My watch was correct at noon, then lost 17 minutes per hour until it stopped six hours ago. It now shows 2:52 pm. What time is it now?",
+      "answer": "10 pm",
+      "explanation": "The watch showed 2:52 pm after losing time; six hours have elapsed since it stopped, giving 10 pm."
+    },
+    {
+      "n": 19,
+      "category": "verbal",
+      "prompt": "Insert all letters of UNSPOILT LOCAL into the blanks once each to make two words forming a phrase. Clue: things are not always what they appear.",
+      "answer": "OPTICAL ILLUSION",
+      "explanation": "The phrase is OPTICAL ILLUSION.",
+      "visual": true
+    },
+    {
+      "n": 20,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "A",
+      "explanation": "Each line across and down contains five black dots and four white dots.",
+      "visual": true
+    },
+    {
+      "n": 21,
+      "category": "diagrammatic",
+      "prompt": "What comes next?",
+      "answer": "A",
+      "explanation": "The figure tumbles 45° at each stage and alternates white, black and striped.",
+      "visual": true
+    },
+    {
+      "n": 22,
+      "category": "verbal",
+      "prompt": "dopiness, uncloaking, dishwasher. Which word shares a feature with all? gallant, crossfire, whirlwind, assault",
+      "answer": "crossfire",
+      "explanation": "Each word contains an embedded tree: do(PINE)ss, uncl(OAK)ing, dishw(ASH)er, cross(FIR)e."
+    },
+    {
+      "n": 23,
+      "category": "numerical",
+      "prompt": "1, 101, 15, 4, 29, −93, 43, −190, ? What number replaces the question mark?",
+      "answer": "57",
+      "explanation": "There are two alternating sequences: +14 and −97."
+    },
+    {
+      "n": 24,
+      "category": "logical",
+      "prompt": "What letter is two letters above the letter two letters to the left of the letter immediately above the letter three letters to the right of Q?",
+      "answer": "C",
+      "explanation": "The answer key gives C.",
+      "visual": true
+    },
+    {
+      "n": 25,
+      "category": "numerical",
+      "prompt": "15, 5, 8, 24, 21, 7, 10, 30, ?, ?, ?, 36, 33. What three numbers are missing?",
+      "answer": "27, 9, 12",
+      "explanation": "The sequence progresses ÷3, +3, ×3, −3 repeatedly."
+    },
+    {
+      "n": 26,
+      "category": "spatial",
+      "prompt": "Which shield below has most in common with the shield above?",
+      "answer": "D",
+      "explanation": "It contains a triangle in a circle, a circle in a triangle with the same orientation, and a black dot in a square.",
+      "visual": true
+    },
+    {
+      "n": 27,
+      "category": "verbal",
+      "prompt": "Using the four letters UMNI only, create a seven-letter word.",
+      "answer": "minimum",
+      "explanation": "The word is MINIMUM."
+    },
+    {
+      "n": 28,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "7",
+      "explanation": "91 ÷ 13 = 7.",
+      "visual": true
+    },
+    {
+      "n": 29,
+      "category": "logical",
+      "prompt": "Switches A, B, C and D operate pairs of lights. D, C, A and B are thrown in turn. Which switch does not work?",
+      "answer": "Switch D",
+      "explanation": "Switch D is faulty.",
+      "visual": true
+    },
+    {
+      "n": 30,
+      "category": "verbal",
+      "prompt": "Which word in brackets is closest in meaning to FUSE (muzzle, explode, coalesce, immobilize, tighten)?",
+      "answer": "coalesce",
+      "explanation": "Fuse means join or coalesce."
+    },
+    {
+      "n": 31,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "17",
+      "explanation": "It is the sum of the two digits (9 + 8) in the quadrant directly opposite.",
+      "visual": true
+    },
+    {
+      "n": 32,
+      "category": "spatial",
+      "prompt": "To which hexagon below can a dot be added so that it meets the same conditions as the hexagon above?",
+      "answer": "E",
+      "explanation": "The dot should appear in two circles and the square.",
+      "visual": true
+    },
+    {
+      "n": 33,
+      "category": "numerical",
+      "prompt": "You have 59 cubic blocks. What is the minimum number to remove to construct a solid cube with none left over?",
+      "answer": "32",
+      "explanation": "The next cube number below 59 is 27; 59 − 27 = 32."
+    },
+    {
+      "n": 34,
+      "category": "verbal",
+      "prompt": "What word meaning DEDUCE becomes a word meaning PROPEL when a letter is removed?",
+      "answer": "DERIVE / DRIVE",
+      "explanation": "Remove E from DERIVE to make DRIVE."
+    },
+    {
+      "n": 35,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "49",
+      "explanation": "(73 + 25) ÷ 2 = 49.",
+      "visual": true
+    },
+    {
+      "n": 36,
+      "category": "verbal",
+      "prompt": "What is the longest English word that can be produced from FEUMOPXCTW, using each letter at most once?",
+      "answer": "COMPUTE",
+      "explanation": "The answer key gives COMPUTE."
+    },
+    {
+      "n": 37,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing section?",
+      "answer": "D",
+      "explanation": "The last two rows of figures repeat the first two rows in reverse.",
+      "visual": true
+    },
+    {
+      "n": 38,
+      "category": "verbal",
+      "prompt": "Work clockwise around the circles to spell two eight-letter words that are antonyms. Each letter is used once in each word.",
+      "answer": "MEDIOCRE, SUPERIOR",
+      "explanation": "The two antonyms are MEDIOCRE and SUPERIOR.",
+      "visual": true
+    },
+    {
+      "n": 39,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "8",
+      "explanation": "The bottom segment number is the sum of the four numbers in the sections either side: 8 + 3 + 4 + 3 = 18.",
+      "visual": true
+    },
+    {
+      "n": 40,
+      "category": "spatial",
+      "prompt": "When the above is folded to form a cube, which is the only one that can be produced?",
+      "answer": "E",
+      "explanation": "The answer key gives E.",
+      "visual": true
+    }
+  ],
+  "validation": {
+    "status": "transcribed-with-answer-key",
+    "visual_question_numbers": [
+      1,
+      3,
+      5,
+      7,
+      10,
+      12,
+      14,
+      16,
+      19,
+      20,
+      21,
+      24,
+      26,
+      28,
+      29,
+      31,
+      32,
+      35,
+      37,
+      38,
+      39,
+      40
+    ],
+    "visual_assets": "Pending extraction/cropping from source PDF pages. Diagram-dependent questions are retained but deferred until original figures are attached.",
+    "note": "Text and keyed answers transcribed from the supplied book. Some prompts rely on original diagrams; these remain marked visual and are excluded from scoring until figures are added."
+  }
+}
