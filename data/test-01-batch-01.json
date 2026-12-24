@@ -1,0 +1,186 @@
+{
+  "book": "The Ultimate IQ Test Book",
+  "authors": [
+    "Philip Carter",
+    "Ken Russell"
+  ],
+  "test": 1,
+  "title": "Test One",
+  "source_printed_pages": [
+    5,
+    6,
+    7
+  ],
+  "source_pdf_pages": [
+    9,
+    10,
+    11
+  ],
+  "questions": [
+    {
+      "id": "t01-q01",
+      "number": 1,
+      "type": "visual-multiple-choice",
+      "category": "diagrammatic",
+      "prompt": "Which piece below, when fitted into the piece on the left, will form a perfect square?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "B",
+      "explanation": "The answer key identifies B.",
+      "visual_asset": "assets/test-01/q01.png",
+      "visual_status": "needs-crop-from-source"
+    },
+    {
+      "id": "t01-q02",
+      "number": 2,
+      "type": "multiple-choice",
+      "category": "verbal",
+      "prompt": "Which word in brackets is most opposite to the word in capitals? PROSCRIBE",
+      "options": [
+        "allow",
+        "stifle",
+        "promote",
+        "verify",
+        "indict"
+      ],
+      "answer": "allow",
+      "explanation": "The answer key gives “allow”. The question asks for the most opposite meaning."
+    },
+    {
+      "id": "t01-q03",
+      "number": 3,
+      "type": "numeric-entry",
+      "category": "numerical",
+      "prompt": "0, 1, 2, 4, 6, 9, 12, 16, ? What number should replace the question mark?",
+      "answer": "20",
+      "explanation": "The increments repeat in pairs: +1, +1, +2, +2, +3, +3, +4, +4."
+    },
+    {
+      "id": "t01-q04",
+      "number": 4,
+      "type": "multiple-choice",
+      "category": "numerical",
+      "prompt": "Which number is the odd one out?",
+      "options": [
+        "9678",
+        "4572",
+        "5261",
+        "5133",
+        "3527",
+        "6895",
+        "7768"
+      ],
+      "answer": "3527",
+      "explanation": "In each other number, the sum of the first two digits equals the sum of the last two digits; for example, 5 + 2 = 6 + 1."
+    },
+    {
+      "id": "t01-q05",
+      "number": 5,
+      "type": "multiple-choice",
+      "category": "verbal",
+      "prompt": "Isotherm is to temperature as isobar is to:",
+      "options": [
+        "atmosphere",
+        "wind",
+        "pressure",
+        "latitude",
+        "current"
+      ],
+      "answer": "pressure",
+      "explanation": "An isotherm relates to temperature; an isobar relates to pressure."
+    },
+    {
+      "id": "t01-q06",
+      "number": 6,
+      "type": "visual-multiple-choice",
+      "category": "numerical",
+      "prompt": "Which is the missing section in the number grid?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "Across rows the numbers proceed +1, +2, +3; down columns they proceed +3, +2, +1.",
+      "visual_asset": "assets/test-01/q06.png",
+      "visual_status": "needs-crop-from-source"
+    },
+    {
+      "id": "t01-q07",
+      "number": 7,
+      "type": "visual-multiple-choice",
+      "category": "diagrammatic",
+      "prompt": "Which is the odd one out?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "C",
+      "explanation": "In the other figures, the black circle is connected to three white circles. In C it is connected to only two.",
+      "visual_asset": "assets/test-01/q07.png",
+      "visual_status": "needs-crop-from-source"
+    },
+    {
+      "id": "t01-q08",
+      "number": 8,
+      "type": "paired-word-selection",
+      "category": "verbal",
+      "prompt": "Identify two words (one from each set of brackets) that have a connection (analogy) with the words in capitals and relate to them in the same way. GRAM (energy, weight, scales); KNOT (water, rope, speed).",
+      "answer": [
+        "weight",
+        "speed"
+      ],
+      "explanation": "A gram is a unit of weight; a knot is a unit of speed."
+    },
+    {
+      "id": "t01-q09",
+      "number": 9,
+      "type": "diagram-numeric-entry",
+      "category": "numerical",
+      "prompt": "Each number in the pyramid is the sum of the two numbers immediately below it. Fill in the pyramid with the missing numbers.",
+      "answer": [
+        "12",
+        "16",
+        "12",
+        "28",
+        "47",
+        "28",
+        "103"
+      ],
+      "explanation": "Each cell is the sum of the two cells directly below it. The completed rows are 2, 5, 7, 9, 3; then 7, 12, 16, 12; then 19, 28, 28; then 47, 56; then 103.",
+      "visual_asset": "assets/test-01/q09.png",
+      "visual_status": "needs-crop-from-source"
+    },
+    {
+      "id": "t01-q10",
+      "number": 10,
+      "type": "visual-multiple-choice",
+      "category": "diagrammatic",
+      "prompt": "Which is the odd one out?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "B",
+      "explanation": "The other figures are the same figure rotated.",
+      "visual_asset": "assets/test-01/q10.png",
+      "visual_status": "needs-crop-from-source"
+    }
+  ],
+  "validation": {
+    "status": "batch-1-transcribed",
+    "note": "Question text and keyed answers transcribed from the supplied PDF. Diagram-dependent questions require source image crops before they can be rendered faithfully. Remaining questions 11–40 are pending."
+  }
+}
