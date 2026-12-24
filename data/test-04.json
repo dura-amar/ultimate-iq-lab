@@ -1,0 +1,366 @@
+{
+  "book": "The Ultimate IQ Test Book",
+  "authors": [
+    "Philip Carter",
+    "Ken Russell"
+  ],
+  "test_number": 4,
+  "title": "Test Four",
+  "total_questions": 40,
+  "source": {
+    "question_pages_printed": "36–44",
+    "answer_pages_printed": "273–274",
+    "pdf_question_pages": "40–48",
+    "pdf_answer_pages": "277–278"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "category": "diagrammatic",
+      "prompt": "What comes next?",
+      "answer": "B",
+      "explanation": "The inner hexagon is dismantled one side at a time anticlockwise, while the outer hexagon is constructed one side at a time clockwise.",
+      "visual": true
+    },
+    {
+      "n": 2,
+      "category": "numerical",
+      "prompt": "100, 97.4, 94.8, ?, 89.6, 87. What number should replace the question mark?",
+      "answer": "92.2",
+      "explanation": "Deduct 2.6 at each stage."
+    },
+    {
+      "n": 3,
+      "category": "verbal",
+      "prompt": "Start at one of the four corner letters and spiral clockwise round the perimeter, finishing at the centre letter to spell out a nine-letter word. Provide the missing letters.",
+      "answer": "DISAPPEAR",
+      "explanation": "The word is DISAPPEAR.",
+      "visual": true
+    },
+    {
+      "n": 4,
+      "category": "numerical",
+      "prompt": "Which number is the odd one out? 9654, 4832, 5945, 7642, 7963, 8216, 3649",
+      "answer": "3649",
+      "explanation": "In all the others, multiply the first two digits to produce the number formed by the last two digits."
+    },
+    {
+      "n": 5,
+      "category": "verbal",
+      "prompt": "Which two words are closest in meaning? qualified, practicable, puissant, feasible, mundane, fine",
+      "answer": [
+        "practicable",
+        "feasible"
+      ],
+      "explanation": "Practicable and feasible are closest in meaning."
+    },
+    {
+      "n": 6,
+      "category": "verbal",
+      "prompt": "Identify two words (one from each set) that have a connection (analogy) with the words in capitals and relate to them in the same way: FIRST (second, next, last); PENULTIMATE (last, third, previous).",
+      "answer": [
+        "second",
+        "last"
+      ],
+      "explanation": "FIRST is followed by second; penultimate means the one before last."
+    },
+    {
+      "n": 7,
+      "category": "numerical",
+      "prompt": "Find five consecutive numbers below that total 23: 6, 2, 9, 3, 4, 7, 2, 9, 3, 2, 6, 4, 9, 1, 2.",
+      "answer": "72932",
+      "explanation": "The five consecutive numbers are 7, 2, 9, 3 and 2, which total 23."
+    },
+    {
+      "n": 8,
+      "category": "diagrammatic",
+      "prompt": "Draw the missing figure in the sequence.",
+      "answer": "",
+      "explanation": "Vertical lines turn dotted, one at a time at each stage. One horizontal line is added at each stage, and the previous lines become dotted.",
+      "visual": true
+    },
+    {
+      "n": 9,
+      "category": "verbal",
+      "prompt": "Which word in brackets is most opposite to SLEEK: sordid, unimaginative, disorderly, dishevelled, oblique?",
+      "answer": "dishevelled",
+      "explanation": "Dishevelled is the opposite of sleek."
+    },
+    {
+      "n": 10,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the number arrangement?",
+      "answer": "1417",
+      "explanation": "42 ÷ 3 = 14 and 51 ÷ 3 = 17.",
+      "visual": true
+    },
+    {
+      "n": 11,
+      "category": "verbal",
+      "prompt": "Change one letter only in each of the words below to produce a familiar phrase: AND FEEL SO TIE WIRE.",
+      "answer": "ADD FUEL TO THE FIRE",
+      "explanation": "Changing one letter in each given word produces “ADD FUEL TO THE FIRE”."
+    },
+    {
+      "n": 12,
+      "category": "spatial",
+      "prompt": "Which is the odd one out?",
+      "answer": "E",
+      "explanation": "The other figures are the same figure rotated.",
+      "visual": true
+    },
+    {
+      "n": 13,
+      "category": "verbal",
+      "prompt": "Which is the odd one out? trivet, tributary, triptych, trident, triad",
+      "answer": "tributary",
+      "explanation": "In the other words, the prefix tri- refers to three."
+    },
+    {
+      "n": 14,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the number pattern?",
+      "answer": "7",
+      "explanation": "The numbers round the centre increase by seven (in the others they increase by three and five respectively).",
+      "visual": true
+    },
+    {
+      "n": 15,
+      "category": "numerical",
+      "prompt": "5862 is to 714 and 3498 is to 1113 and 9516 is to 156; therefore 8257 is to what?",
+      "answer": "157",
+      "explanation": "7 + 8 = 15 and 2 + 5 = 7."
+    },
+    {
+      "n": 16,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "B",
+      "explanation": "Looking across, an outer circle is removed; looking down, an outer circle is added.",
+      "visual": true
+    },
+    {
+      "n": 17,
+      "category": "verbal",
+      "prompt": "Mohair is to wool as shantung is to: silk, cotton, linen, nylon, fabric.",
+      "answer": "silk",
+      "explanation": "Shantung is a type of silk fabric."
+    },
+    {
+      "n": 18,
+      "category": "logical",
+      "prompt": "Place the numbers 1–6 into the circles, one number per circle, so that the sum of the numbers 4 and 1 and all numbers between them totals 12; the sum of 4 and 6 and all numbers between them totals 21; and the sum of 2 and 1 and all numbers between them totals 8.",
+      "answer": "425136",
+      "explanation": "One valid arrangement is 425136; the reverse arrangement 631524 is also accepted by the answer key.",
+      "visual": true
+    },
+    {
+      "n": 19,
+      "category": "verbal",
+      "prompt": "If meat in a river (3 in 6) is T(HAM)ES, can you find a monkey in a tall building (3 in 10)?",
+      "answer": "SKYSCRAPER",
+      "explanation": "The word is SKYSCR(APE)R."
+    },
+    {
+      "n": 20,
+      "category": "diagrammatic",
+      "prompt": "What comes next in the sequence?",
+      "answer": "D",
+      "explanation": "Across the sequence, the top-left dot moves to the opposite corner; the top-right dot moves one corner anticlockwise; the bottom-left dot moves between the top two corners; and the bottom-right dot moves one corner clockwise.",
+      "visual": true
+    },
+    {
+      "n": 21,
+      "category": "diagrammatic",
+      "prompt": "Which arc is missing?",
+      "answer": "C",
+      "explanation": "The first three arcs are repeated, and the position of the arc shifts 180°.",
+      "visual": true
+    },
+    {
+      "n": 22,
+      "category": "verbal",
+      "prompt": "Which four bits can be joined together to form two words that have opposite meanings? ERT, UCE, DES, END, EXP, EAR, AND, SIP, RED, GOS.",
+      "answer": [
+        "EXPAND",
+        "REDUCE"
+      ],
+      "explanation": "The two antonyms are EXPAND and REDUCE."
+    },
+    {
+      "n": 23,
+      "category": "numerical",
+      "prompt": "Which is the missing section in the number grid?",
+      "answer": "C",
+      "explanation": "Looking across each line, add three; looking down each column, add two.",
+      "visual": true
+    },
+    {
+      "n": 24,
+      "category": "verbal",
+      "prompt": "Identify two words that sound alike but are spelled differently, meaning (a) a straight line connecting two points on a curve and (b) rope.",
+      "answer": [
+        "chord",
+        "cord"
+      ],
+      "explanation": "A chord is a straight line joining two points on a curve; cord means rope."
+    },
+    {
+      "n": 25,
+      "category": "logical",
+      "prompt": "Find the ages of Mary, George, Alice, Claire and Stephen if: Mary + George = 33; Alice + Claire = 95; Stephen + Mary = 72; Mary + Claire = 87; Stephen + George = 73.",
+      "answer": [
+        "Mary 16",
+        "George 17",
+        "Alice 24",
+        "Claire 71",
+        "Stephen 56"
+      ],
+      "explanation": "Mary is 16, George 17, Alice 24, Claire 71 and Stephen 56."
+    },
+    {
+      "n": 26,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "E",
+      "explanation": "Across and down, lines are carried forward from the first two squares to the final square when they appear in the same position twice; they then switch between complete and broken lines.",
+      "visual": true
+    },
+    {
+      "n": 27,
+      "category": "verbal",
+      "prompt": "Using the four letters CILT only, create a seven-letter word.",
+      "answer": "ILLICIT",
+      "explanation": "The word is ILLICIT."
+    },
+    {
+      "n": 28,
+      "category": "numerical",
+      "prompt": "53 (3) 59; 92 (4) 98; 34 (2) 38; 71 (?) 79. What number should replace the question mark?",
+      "answer": "9",
+      "explanation": "The missing middle number is 9: (7 × 9) ÷ (7 × 1)."
+    },
+    {
+      "n": 29,
+      "category": "verbal",
+      "prompt": "Work clockwise round the circles to spell out two eight-letter words that are synonyms. Each word starts in a different circle; every letter is used once and all letters are consecutive.",
+      "answer": [
+        "FOLLOWER",
+        "DISCIPLE"
+      ],
+      "explanation": "The synonyms are FOLLOWER and DISCIPLE.",
+      "visual": true
+    },
+    {
+      "n": 30,
+      "category": "diagrammatic",
+      "prompt": "Draw the missing figure in the sequence.",
+      "answer": "",
+      "explanation": "The white dot moves corner/side/corner anticlockwise and the black dot does the same clockwise.",
+      "visual": true
+    },
+    {
+      "n": 31,
+      "category": "verbal",
+      "prompt": "abashed, derail, little, ? What comes next? Options: mellow, entail, leader, elicit, status.",
+      "answer": "elicit",
+      "explanation": "The following word begins with the last two letters of the previous word reversed."
+    },
+    {
+      "n": 32,
+      "category": "verbal",
+      "prompt": "Produce an eight-letter word by joining together two of these four-letter sets: cred, agon, lues, once, deva, some, come, pent.",
+      "answer": "pentagon",
+      "explanation": "PENT + AGON forms PENTAGON."
+    },
+    {
+      "n": 33,
+      "category": "numerical",
+      "prompt": "What number is three places away from itself plus three, two places away from itself multiplied by two, two places away from itself less four and two places away from itself divided by three?",
+      "answer": "9",
+      "explanation": "The number is 9."
+    },
+    {
+      "n": 34,
+      "category": "diagrammatic",
+      "prompt": "What comes next?",
+      "answer": "A",
+      "explanation": "Across the squares, the top-left corner alternates one line/two lines/three lines; the top-right corner alternates line right vertical/line left vertical; the bottom-left corner alternates top horizontal/bottom horizontal; and the bottom-right corner alternates diagonal between opposite corners.",
+      "visual": true
+    },
+    {
+      "n": 35,
+      "category": "spatial",
+      "prompt": "What percentage of the figure is shaded?",
+      "answer": "62.5%",
+      "explanation": "The shaded proportion is 5/8 = 0.625 = 62.5%.",
+      "visual": true
+    },
+    {
+      "n": 36,
+      "category": "logical",
+      "prompt": "What letter is two letters away clockwise from the letter directly opposite the letter three letters away anticlockwise from C?",
+      "answer": "F",
+      "explanation": "Following the positions around the letter arrangement gives F.",
+      "visual": true
+    },
+    {
+      "n": 37,
+      "category": "verbal",
+      "prompt": "Spiral clockwise round the perimeter and finish at the centre square to spell out a nine-letter word. Find the starting point and provide the missing letters.",
+      "answer": "HIBERNATE",
+      "explanation": "The word is HIBERNATE.",
+      "visual": true
+    },
+    {
+      "n": 38,
+      "category": "numerical",
+      "prompt": "What is one-third of one-quarter of one-fifth of one-half of 120?",
+      "answer": "1",
+      "explanation": "Work through the divisions: 120 ÷ 2 = 60; 60 ÷ 5 = 12; 12 ÷ 4 = 3; 3 ÷ 3 = 1."
+    },
+    {
+      "n": 39,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "D",
+      "explanation": "All lines are continued; wavy lines become straight and straight lines become wavy.",
+      "visual": true
+    },
+    {
+      "n": 40,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the number arrangement?",
+      "answer": "52",
+      "explanation": "Start at the top-left corner and work along the top line, then back along the second line, and so on, adding nine then subtracting three.",
+      "visual": true
+    }
+  ],
+  "validation": {
+    "status": "transcribed-with-answer-key",
+    "visual_question_numbers": [
+      1,
+      3,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      21,
+      23,
+      26,
+      29,
+      30,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40
+    ],
+    "visual_assets": "Pending extraction/cropping from source PDF pages. Diagram-dependent questions are retained but deferred until original figures are attached.",
+    "note": "Question wording and keyed answers transcribed from the supplied book. Diagram-dependent items remain marked visual and excluded from scoring until figures are attached. Question 18 includes two valid arrangements in the printed key; the app's current exact-answer grader uses the first arrangement."
+  }
+}
