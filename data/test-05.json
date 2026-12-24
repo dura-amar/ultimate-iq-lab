@@ -1,0 +1,369 @@
+{
+  "book": "The Ultimate IQ Test Book",
+  "authors": [
+    "Philip Carter",
+    "Ken Russell"
+  ],
+  "test_number": 5,
+  "title": "Test Five",
+  "total_questions": 40,
+  "source": {
+    "question_pages_printed": "45–53",
+    "answer_pages_printed": "274–275",
+    "pdf_question_pages": "49–57",
+    "pdf_answer_pages": "278–279"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "category": "diagrammatic",
+      "prompt": "Which is the odd one out?",
+      "answer": "C",
+      "explanation": "The correct choice has three white and one black on the left, and three black and one white on the right. The other figures have the opposite arrangement.",
+      "visual": true
+    },
+    {
+      "n": 2,
+      "category": "verbal",
+      "prompt": "Which word in brackets is most opposite in meaning to REVERENT: candid, lucid, cheeky, content, culpable?",
+      "answer": "cheeky",
+      "explanation": "Cheeky is the opposite in meaning to reverent."
+    },
+    {
+      "n": 3,
+      "category": "verbal",
+      "prompt": "Identify two words (one from each set of brackets) that connect with the words in capitals in the same way: COCHLEA (shell, ear, brain); CEREBELLUM (heart, nose, brain).",
+      "answer": [
+        "ear",
+        "brain"
+      ],
+      "explanation": "The cochlea is part of the ear; the cerebellum is part of the brain."
+    },
+    {
+      "n": 4,
+      "category": "numerical",
+      "prompt": "Which number is the odd one out? 3647, 2536, 5869, 6957, 1425, 4758.",
+      "answer": "6957",
+      "explanation": "All the others progress +3, −2, +3 through their digits."
+    },
+    {
+      "n": 5,
+      "category": "verbal",
+      "prompt": "Read clockwise to find a 16-letter word. Only alternate letters have been shown; find the starting point.",
+      "answer": "CIRCUMNAVIGATION",
+      "explanation": "The word is CIRCUMNAVIGATION.",
+      "visual": true
+    },
+    {
+      "n": 6,
+      "category": "spatial",
+      "prompt": "How many lines appear below?",
+      "answer": "12",
+      "explanation": "The answer is 12 lines.",
+      "visual": true
+    },
+    {
+      "n": 7,
+      "category": "numerical",
+      "prompt": "0, 1, 2, 5, 20, 25, ?, ? What two numbers should replace the question marks?",
+      "answer": [
+        "150",
+        "157"
+      ],
+      "explanation": "The sequence progresses +1, ×2, +3, ×4, +5, ×6, +7."
+    },
+    {
+      "n": 8,
+      "category": "verbal",
+      "prompt": "Which is the odd one out? exacerbate, alleviate, amplify, escalate, inflate.",
+      "answer": "alleviate",
+      "explanation": "Alleviate means to lessen; the other words mean to increase."
+    },
+    {
+      "n": 9,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the number arrangement?",
+      "answer": "4",
+      "explanation": "(6 + 7) − (4 + 5) = 4.",
+      "visual": true
+    },
+    {
+      "n": 10,
+      "category": "verbal",
+      "prompt": "The name of which creature can be placed on the bottom row to complete seven three-letter words reading downwards?",
+      "answer": "OCTOPUS",
+      "explanation": "OCTOPUS completes the seven words: DUO, ARC, SAT, AGO, MAP, YOU and WAS.",
+      "visual": true
+    },
+    {
+      "n": 11,
+      "category": "diagrammatic",
+      "prompt": "What comes next in the sequence?",
+      "answer": "C",
+      "explanation": "At each stage the third circle moves to the end and the sixth circle moves to the beginning.",
+      "visual": true
+    },
+    {
+      "n": 12,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the number arrangement?",
+      "answer": "8",
+      "explanation": "The number in the middle is the average of the numbers around the outside: 48 ÷ 6 = 8.",
+      "visual": true
+    },
+    {
+      "n": 13,
+      "category": "verbal",
+      "prompt": "Start at one of the four corner letters and spiral clockwise round the perimeter, finishing at the centre letter to spell a nine-letter word. Provide the missing letters.",
+      "answer": "MAGNETISM",
+      "explanation": "The word is MAGNETISM.",
+      "visual": true
+    },
+    {
+      "n": 14,
+      "category": "numerical",
+      "prompt": "In eight years' time the combined age of me and my two sons will be 124. What will it be in five years' time?",
+      "answer": "115",
+      "explanation": "There are three people. Their combined age now is 124 − (8 × 3) = 100; in five years it will be 100 + (5 × 3) = 115."
+    },
+    {
+      "n": 15,
+      "category": "verbal",
+      "prompt": "Which two words are closest in meaning? old, stiff, ripe, pure, uniform, mellow.",
+      "answer": [
+        "ripe",
+        "mellow"
+      ],
+      "explanation": "Ripe and mellow are closest in meaning."
+    },
+    {
+      "n": 16,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "C",
+      "explanation": "All lines carry on and change from dotted to unbroken, and vice versa.",
+      "visual": true
+    },
+    {
+      "n": 17,
+      "category": "verbal",
+      "prompt": "abyss is to chasm as fissure is to: crevice, recess, gorge, canyon, opening.",
+      "answer": "crevice",
+      "explanation": "A fissure is a crevice, just as an abyss is a chasm."
+    },
+    {
+      "n": 18,
+      "category": "numerical",
+      "prompt": "Jack is twice as old as Jill, but in five years' time he will only be one and a half times as old. How old are Jack and Jill now?",
+      "answer": [
+        "Jack 10",
+        "Jill 5"
+      ],
+      "explanation": "Jack is 10 and Jill is 5."
+    },
+    {
+      "n": 19,
+      "category": "verbal",
+      "prompt": "Change one letter only in each of the words below to produce a familiar phrase: HOME SO LINE.",
+      "answer": "COME TO LIFE",
+      "explanation": "Changing one letter in each word produces COME TO LIFE."
+    },
+    {
+      "n": 20,
+      "category": "diagrammatic",
+      "prompt": "Draw the missing figure in the sequence.",
+      "answer": "",
+      "explanation": "The sequence progresses circle, triangle, diamond, with alternate horizontal and vertical lines.",
+      "visual": true
+    },
+    {
+      "n": 21,
+      "category": "numerical",
+      "prompt": "1000, 865, ?, 595, 460, 325. What number should replace the question mark?",
+      "answer": "730",
+      "explanation": "Deduct 135 each time."
+    },
+    {
+      "n": 22,
+      "category": "spatial",
+      "prompt": "Which shield below has most in common with the shield above?",
+      "answer": "C",
+      "explanation": "It contains four black dots and three white dots.",
+      "visual": true
+    },
+    {
+      "n": 23,
+      "category": "verbal",
+      "prompt": "Identify two words that sound alike but are spelled differently, meaning: potency; small insect.",
+      "answer": [
+        "might",
+        "mite"
+      ],
+      "explanation": "Might means potency; mite is a small insect."
+    },
+    {
+      "n": 24,
+      "category": "numerical",
+      "prompt": "Multiply the lowest even number in the grid by the highest odd number.",
+      "answer": "2646",
+      "explanation": "14 × 189 = 2646.",
+      "visual": true
+    },
+    {
+      "n": 25,
+      "category": "verbal",
+      "prompt": "What is the meaning of laconic? dull, uninspiring; tearful; using few words; emotionally unstable; sarcastic.",
+      "answer": "using few words",
+      "explanation": "Laconic means using few words."
+    },
+    {
+      "n": 26,
+      "category": "verbal",
+      "prompt": "Work clockwise round each circle to spell out two eight-letter words that are synonymous. Find the starting points and provide the missing letters.",
+      "answer": [
+        "SATURATE",
+        "WATERLOG"
+      ],
+      "explanation": "The synonymous words are SATURATE and WATERLOG.",
+      "visual": true
+    },
+    {
+      "n": 27,
+      "category": "numerical",
+      "prompt": "17, 4, 29, 13, 41, 22, 53, 31, ? What number should replace the question mark?",
+      "answer": "65",
+      "explanation": "There are two alternating sequences: one increases by 12 and the other by 9."
+    },
+    {
+      "n": 28,
+      "category": "diagrammatic",
+      "prompt": "What comes next in the sequence?",
+      "answer": "C",
+      "explanation": "The large rectangle is dismantled half a side at a time anticlockwise; the small rectangle is constructed half a side at a time clockwise.",
+      "visual": true
+    },
+    {
+      "n": 29,
+      "category": "verbal",
+      "prompt": "Spiral clockwise round the perimeter and finish at the centre square to spell out a nine-letter word. Find the starting point and provide the missing letters.",
+      "answer": "TESTIMONY",
+      "explanation": "The word is TESTIMONY.",
+      "visual": true
+    },
+    {
+      "n": 30,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the arrangement?",
+      "answer": "6",
+      "explanation": "The numbers in the triangles, squares and circles each add up to 33.",
+      "visual": true
+    },
+    {
+      "n": 31,
+      "category": "spatial",
+      "prompt": "To which hexagon below can a dot be added so that both dots then meet the same conditions as the two dots in the hexagon above?",
+      "answer": "C",
+      "explanation": "One dot must appear in one triangle and the other dot in two triangles, as in the example.",
+      "visual": true
+    },
+    {
+      "n": 32,
+      "category": "logical",
+      "prompt": "Three teams, from England, Scotland and Wales, are competing for two trophies, one for golf and one for tennis. How many different outcomes of the two competitions exist? 6, 8, 9 or 12?",
+      "answer": "9",
+      "explanation": "There are three possible winners of golf and three possible winners of tennis: 3 × 3 = 9 outcomes."
+    },
+    {
+      "n": 33,
+      "category": "verbal",
+      "prompt": "Which is the odd one out? statement, fluster, retirement, restful, testament.",
+      "answer": "retirement",
+      "explanation": "Statement and testament are anagram pairs; fluster and restful are also anagram pairs."
+    },
+    {
+      "n": 34,
+      "category": "logical",
+      "prompt": "Switch A turns lights 1 and 2 on/off or off/on; Switch B turns lights 2 and 4 on/off or off/on; Switch C turns lights 1 and 3 on/off or off/on; Switch D turns lights 3 and 4 on/off or off/on. Switches B, D, A and C are thrown in turn. Which switch does not work at all?",
+      "answer": "Switch A",
+      "explanation": "Switch A is faulty.",
+      "visual": true
+    },
+    {
+      "n": 35,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark in the number arrangement?",
+      "answer": "2",
+      "explanation": "Each square block of four numbers totals 15.",
+      "visual": true
+    },
+    {
+      "n": 36,
+      "category": "diagrammatic",
+      "prompt": "What comes next in the sequence?",
+      "answer": "E",
+      "explanation": "The small ellipse moves 45° clockwise and alternates inside and outside the larger ellipse.",
+      "visual": true
+    },
+    {
+      "n": 37,
+      "category": "verbal",
+      "prompt": "Find two words (7, 4) in this diagram. Letters are traced across the circle by chords. If the next letter is four letters or less away, it is found by tracing around the circumference. Clue: may be difficult to swim over.",
+      "answer": "BARRIER REEF",
+      "explanation": "The two words are BARRIER REEF.",
+      "visual": true
+    },
+    {
+      "n": 38,
+      "category": "spatial",
+      "prompt": "What letter is immediately to the left of the letter that is immediately below the letter two to the left of the letter I?",
+      "answer": "K",
+      "explanation": "Following the positions in the letter arrangement gives K.",
+      "visual": true
+    },
+    {
+      "n": 39,
+      "category": "numerical",
+      "prompt": "Which number is the odd one out? 3861, 8712, 5247, 4356, 1485, 3645.",
+      "answer": "3645",
+      "explanation": "In all the others, the number formed by the first two digits added to the number formed by the second two digits equals 99."
+    },
+    {
+      "n": 40,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "B",
+      "explanation": "Looking across and down, dots appearing in the same position in the first two squares are carried forward to the third square, but change from black to white and vice versa.",
+      "visual": true
+    }
+  ],
+  "validation": {
+    "status": "transcribed-with-answer-key",
+    "visual_question_numbers": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      20,
+      22,
+      24,
+      26,
+      28,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40
+    ],
+    "visual_assets": "Pending extraction/cropping from source PDF pages. Diagram-dependent questions are retained but deferred until original figures are attached.",
+    "note": "Question wording and keyed answers transcribed from the supplied book. Diagram-dependent items remain marked visual and excluded from scoring until figures are attached."
+  }
+}
