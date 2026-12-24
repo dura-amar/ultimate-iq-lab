@@ -1,0 +1,377 @@
+{
+  "book": "The Ultimate IQ Test Book",
+  "authors": [
+    "Philip Carter",
+    "Ken Russell"
+  ],
+  "test_number": 3,
+  "title": "Test Three",
+  "total_questions": 40,
+  "source": {
+    "question_pages_printed": "25–35",
+    "answer_pages_printed": "271–272",
+    "pdf_question_pages": "29–39",
+    "pdf_answer_pages": "276–277"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "category": "diagrammatic",
+      "prompt": "Complete the analogy shown in the original figures.",
+      "answer": "E",
+      "explanation": "The answer key gives E.",
+      "visual": true
+    },
+    {
+      "n": 2,
+      "category": "verbal",
+      "prompt": "Which is the odd one out? cymbal, marimba, vibraphone, trombone, glockenspiel",
+      "answer": "trombone",
+      "explanation": "The others are percussion instruments."
+    },
+    {
+      "n": 3,
+      "category": "verbal",
+      "prompt": "Match each word to its definition: stationary, less, stationery, principal, fewer, principle. Definitions: head of school; fundamental truth; standing still; writing materials; smaller in amount; smaller in number.",
+      "answer": [
+        "principal",
+        "principle",
+        "stationary",
+        "stationery",
+        "less",
+        "fewer"
+      ],
+      "explanation": "Head of school = principal; fundamental truth = principle; standing still = stationary; writing materials = stationery; smaller in amount = less; smaller in number = fewer. All six are required."
+    },
+    {
+      "n": 4,
+      "category": "numerical",
+      "prompt": "Which is the odd number out? 462, 683, 385, 198, 253, 781, 594",
+      "answer": "683",
+      "explanation": "In the other numbers, add the first and last digits to arrive at the middle digit."
+    },
+    {
+      "n": 5,
+      "category": "verbal",
+      "prompt": "PURE AS TUFT is an anagram of which two words that are opposite in meaning?",
+      "answer": [
+        "PAST",
+        "FUTURE"
+      ],
+      "explanation": "The two words are PAST and FUTURE."
+    },
+    {
+      "n": 6,
+      "category": "logical",
+      "prompt": "Which letter is midway between the letter two letters below the letter immediately to the left of G, and the letter three letters above the letter immediately to the right of V?",
+      "answer": "L",
+      "explanation": "The answer key gives L.",
+      "visual": true
+    },
+    {
+      "n": 7,
+      "category": "diagrammatic",
+      "prompt": "Complete the analogy shown in the original figures.",
+      "answer": "D",
+      "explanation": "To each arc, add a quarter of a circle clockwise.",
+      "visual": true
+    },
+    {
+      "n": 8,
+      "category": "verbal",
+      "prompt": "Complete two eight-letter words, one in each circle, both reading clockwise. The words are synonyms. Find the starting points and provide the missing letters.",
+      "answer": [
+        "ESCALATE",
+        "HEIGHTEN"
+      ],
+      "explanation": "The two synonyms are ESCALATE and HEIGHTEN.",
+      "visual": true
+    },
+    {
+      "n": 9,
+      "category": "numerical",
+      "prompt": "1, 50, 6, 45, 11, 40, 16, 35, 21, ?, ? Which numbers should replace the question marks?",
+      "answer": [
+        "30",
+        "26"
+      ],
+      "explanation": "There are two alternating sequences: add 5 starting at 1; subtract 5 starting at 50."
+    },
+    {
+      "n": 10,
+      "category": "verbal",
+      "prompt": "Arrange these words into alphabetical order: acescence, acetamide, acerbated, acetified, acellular, acescency, acetabula, acerbates.",
+      "answer": [
+        "acellular",
+        "acerbated",
+        "acerbates",
+        "acescence",
+        "acescency",
+        "acetabula",
+        "acetamide",
+        "acetified"
+      ],
+      "explanation": "The answer key gives this alphabetical order."
+    },
+    {
+      "n": 11,
+      "category": "spatial",
+      "prompt": "When the figure above is folded to form a cube, which is the only one of the options that can be produced?",
+      "answer": "D",
+      "explanation": "The answer key gives D.",
+      "visual": true
+    },
+    {
+      "n": 12,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing section?",
+      "answer": "B",
+      "explanation": "Start at the bottom-left square and work along the bottom row, then back along the next row up, repeating 38219.",
+      "visual": true
+    },
+    {
+      "n": 13,
+      "category": "verbal",
+      "prompt": "Solve the anagram in brackets to complete the quotation with a 10-letter word: “The difference between golf and (torn veg men) is that in golf you cannot improve your lie.” — George Deukmejian",
+      "answer": "government",
+      "explanation": "The anagram is GOVERNMENT."
+    },
+    {
+      "n": 14,
+      "category": "diagrammatic",
+      "prompt": "Which shield should replace the question mark?",
+      "answer": "E",
+      "explanation": "Each line across and down contains one each of the three symbols; in each line one symbol is black and one is upside down.",
+      "visual": true
+    },
+    {
+      "n": 15,
+      "category": "verbal",
+      "prompt": "Take one letter from each circle in turn, using each letter once only, to find two eight-letter words that are similar in meaning. Both words read clockwise and each starts in a different circle.",
+      "answer": [
+        "PAMPHLET",
+        "BROCHURE"
+      ],
+      "explanation": "The two similar words are PAMPHLET and BROCHURE.",
+      "visual": true
+    },
+    {
+      "n": 16,
+      "category": "diagrammatic",
+      "prompt": "What letters should replace the question marks?",
+      "answer": "VHU",
+      "explanation": "The numbers spelled out below are the number of sides in the figures in which they appear.",
+      "visual": true
+    },
+    {
+      "n": 17,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "4",
+      "explanation": "6 × 9 = 54, reading down the middle two blocks.",
+      "visual": true
+    },
+    {
+      "n": 18,
+      "category": "verbal",
+      "prompt": "Bizarre is to outlandish as eccentric is to: eerie, quirky, esoteric, weird, curious.",
+      "answer": "quirky",
+      "explanation": "Quirky is the matching synonym."
+    },
+    {
+      "n": 19,
+      "category": "numerical",
+      "prompt": "A market stall owner received a consignment of eggs. 72 were cracked, which was 12 per cent of the total consignment. How many eggs were in the consignment?",
+      "answer": "600",
+      "explanation": "72 ÷ 12 × 100 = 600."
+    },
+    {
+      "n": 20,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "C",
+      "explanation": "Looking across and down, the triangles turn through 90°.",
+      "visual": true
+    },
+    {
+      "n": 21,
+      "category": "verbal",
+      "prompt": "MTD is to PXB as FRJ is to what?",
+      "answer": "IVH",
+      "explanation": "The first letter moves three places forwards (F to I), the second four places forwards (R to V), and the third two places backwards (J to H)."
+    },
+    {
+      "n": 22,
+      "category": "logical",
+      "prompt": "A B C D E F G H. What letter is two letters to the left of the letter immediately to the right of the letter three letters to the right of A?",
+      "answer": "C",
+      "explanation": "The answer key gives C."
+    },
+    {
+      "n": 23,
+      "category": "diagrammatic",
+      "prompt": "Which circle below should be placed in the large circle above?",
+      "answer": "C",
+      "explanation": "Each circle is repeated rotated.",
+      "visual": true
+    },
+    {
+      "n": 24,
+      "category": "verbal",
+      "prompt": "Using the five letters LOPER only, create a nine-letter word.",
+      "answer": "PROPELLER",
+      "explanation": "The nine-letter word is PROPELLER."
+    },
+    {
+      "n": 25,
+      "category": "numerical",
+      "prompt": "16, 23, 19, 19, 22, 15, 25, ? What number should replace the question mark?",
+      "answer": "11",
+      "explanation": "There are two alternating sequences: +3 and −4."
+    },
+    {
+      "n": 26,
+      "category": "numerical",
+      "prompt": "Simplify 14/55 ÷ 56/77 as the lowest fraction.",
+      "answer": "7/20",
+      "explanation": "14/55 ÷ 56/77 = 14/55 × 77/56 = 7/20."
+    },
+    {
+      "n": 27,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing box?",
+      "answer": "C",
+      "explanation": "Each row and column contains six complete lines and six broken lines.",
+      "visual": true
+    },
+    {
+      "n": 28,
+      "category": "verbal",
+      "prompt": "Which word in brackets is most opposite in meaning to PLAUSIBLE: appropriate, improbable, clichéd, artificial, distasteful?",
+      "answer": "improbable",
+      "explanation": "Improbable is most opposite in meaning to plausible."
+    },
+    {
+      "n": 29,
+      "category": "numerical",
+      "prompt": "The cost of an identical three-course lunch for four people was £56. The main course cost twice as much as the sweet, and the sweet cost twice as much as the starter. How much did the main course cost per person?",
+      "answer": "£8.00",
+      "explanation": "Starter = 1 unit, sweet = 2 units, main = 4 units; 7 units cost £56, so each unit costs £8. The main course costs £32 total, or £8 per person."
+    },
+    {
+      "n": 30,
+      "category": "verbal",
+      "prompt": "aplomb, dodge, graph, jerk, ? What comes next? Options: laugh, maroon, link, nickel, midnight.",
+      "answer": "maroon",
+      "explanation": "The letters start and finish with the alphabetic sequence ABcDEfGHiJKlMN."
+    },
+    {
+      "n": 31,
+      "category": "diagrammatic",
+      "prompt": "What comes next?",
+      "answer": "C",
+      "explanation": "The top arm moves 45° clockwise at each stage and the bottom arm moves 90° clockwise.",
+      "visual": true
+    },
+    {
+      "n": 32,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "55",
+      "explanation": "Each number indicates its position in the grid; 55 indicates row 5, column 5.",
+      "visual": true
+    },
+    {
+      "n": 33,
+      "category": "verbal",
+      "prompt": "OVATE GNOME is an anagram of which familiar phrase (3, 1, 4, 2)? Clue: make haste.",
+      "answer": "GET A MOVE ON",
+      "explanation": "The phrase is GET A MOVE ON."
+    },
+    {
+      "n": 34,
+      "category": "diagrammatic",
+      "prompt": "Complete the analogy shown in the original figures.",
+      "answer": "B",
+      "explanation": "Only dots that appear in the same position just twice in the first three hexagons are carried forward to the final hexagons.",
+      "visual": true
+    },
+    {
+      "n": 35,
+      "category": "numerical",
+      "prompt": "What number should replace the question mark?",
+      "answer": "12",
+      "explanation": "Add the digits of each three-figure number to obtain the two-digit numbers."
+    },
+    {
+      "n": 36,
+      "category": "verbal",
+      "prompt": "Find the starting point and work from letter to adjacent letter vertically, horizontally and diagonally to spell out a 17-letter phrase (2, 7, 8).",
+      "answer": "NO STRINGS ATTACHED",
+      "explanation": "The phrase is NO STRINGS ATTACHED.",
+      "visual": true
+    },
+    {
+      "n": 37,
+      "category": "diagrammatic",
+      "prompt": "Which is the missing tile?",
+      "answer": "C",
+      "explanation": "In each row and column, only lines common to the first two squares are carried forward to the final square.",
+      "visual": true
+    },
+    {
+      "n": 38,
+      "category": "logical",
+      "prompt": "At each stage the black dot moves three corners clockwise and the white dot moves four corners anticlockwise. After how many stages will both dots be together in the same corner?",
+      "answer": "never",
+      "explanation": "They will never meet: in a heptagon, three corners clockwise is the same as four corners anticlockwise."
+    },
+    {
+      "n": 39,
+      "category": "verbal",
+      "prompt": "The name of which reptile can be placed on the bottom row to complete nine three-letter words reading downwards?",
+      "answer": "CHAMELEON",
+      "explanation": "CHAMELEON completes ARC, ASH, SEA, GEM, PIE, AIL, HUE, AGO and MAN.",
+      "visual": true
+    },
+    {
+      "n": 40,
+      "category": "numerical",
+      "prompt": "The four sections of the final circle contain 5 at top-left and three missing numbers. What numbers replace the question marks, in order: top-right, bottom-left, bottom-right?",
+      "answer": [
+        "18",
+        "36",
+        "15"
+      ],
+      "explanation": "Top-left is one third of bottom-right; bottom-right is three less than top-right; top-right is half of bottom-left. Therefore the missing values are 18, 36 and 15.",
+      "visual": true
+    }
+  ],
+  "validation": {
+    "status": "transcribed-with-answer-key",
+    "visual_question_numbers": [
+      1,
+      6,
+      7,
+      8,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      20,
+      23,
+      27,
+      31,
+      32,
+      34,
+      36,
+      37,
+      39,
+      40
+    ],
+    "visual_assets": "Pending extraction/cropping from source PDF pages. Diagram-dependent questions are retained but deferred until original figures are attached.",
+    "note": "Question wording and keyed answers transcribed from the supplied book. Diagram-dependent items, including the letter-position grid in Question 6, are marked visual and excluded from scoring until original figures are attached. Question 40's numeric values are derived directly from the answer-key relationships."
+  }
+}
