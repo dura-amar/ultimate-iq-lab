@@ -385,12 +385,8 @@
       "category": "numerical",
       "type": "entry",
       "prompt": "Alf has four times as many as Jim, and Jim has three times as many as Sid. Altogether they have 192. How many has each?",
-      "answer": {
-        "Alf": 144,
-        "Jim": 36,
-        "Sid": 12
-      },
-      "explanation": "Sid = 12, Jim = 3 × 12 = 36, Alf = 4 × 36 = 144."
+      "answer": "Alf 144, Jim 36, Sid 12",
+      "explanation": "Sid = 12; Jim = 3 × 12 = 36; Alf = 4 × 36 = 144."
     },
     {
       "n": 29,
