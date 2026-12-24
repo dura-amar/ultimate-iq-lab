@@ -65,7 +65,8 @@
       "category": "logical",
       "prompt": "Which letter is midway between the letter two letters below the letter immediately to the left of G, and the letter three letters above the letter immediately to the right of V?",
       "answer": "L",
-      "explanation": "The answer key gives L."
+      "explanation": "The answer key gives L.",
+      "visual": true
     },
     {
       "n": 7,
@@ -350,6 +351,7 @@
     "status": "transcribed-with-answer-key",
     "visual_question_numbers": [
       1,
+      6,
       7,
       8,
       11,
@@ -370,6 +372,6 @@
       40
     ],
     "visual_assets": "Pending extraction/cropping from source PDF pages. Diagram-dependent questions are retained but deferred until original figures are attached.",
-    "note": "Question wording and keyed answers transcribed from the supplied book. Diagram-dependent items are marked visual and excluded from scoring until original figures are attached. Question 40's numeric values are derived directly from the answer-key relationships."
+    "note": "Question wording and keyed answers transcribed from the supplied book. Diagram-dependent items, including the letter-position grid in Question 6, are marked visual and excluded from scoring until original figures are attached. Question 40's numeric values are derived directly from the answer-key relationships."
   }
 }
