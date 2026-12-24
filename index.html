@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b32">
+  <meta name="theme-color" content="#FAF9F6">
   <meta name="description" content="A focused self-study workspace for reasoning practice, test preparation and progress review.">
   <title>IQ LAB — Your reasoning workspace</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/css/app.css">
 </head>
 <body>
@@ -38,25 +38,28 @@
       </header>
 
       <section class="view active" id="view-dashboard">
-        <div class="welcome-row">
-          <div><div class="eyebrow">YOUR LEARNING, AT A GLANCE</div><h1>Build a sharper <em>way of thinking.</em></h1><p class="lead">A calm place to practise, understand your mistakes and track your reasoning progress.</p></div>
-          <div class="welcome-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">IQ<span>+</span></div><i class="spark spark-one">✦</i><i class="spark spark-two">✧</i></div>
+        <div class="dashboard-intro">
+          <div class="eyebrow">YOUR LEARNING DESK</div>
+          <h1>A little progress, <em>every day.</em></h1>
+          <p class="lead">A quiet place to practise clear thinking and learn from each attempt.</p>
         </div>
-
-        <div class="stats-grid">
-          <article class="stat-card"><div class="stat-top"><span>Questions attempted</span><span class="stat-icon blue">↗</span></div><strong id="statAttempted">0</strong><small>Across completed sessions</small></article>
-          <article class="stat-card"><div class="stat-top"><span>Correct answers</span><span class="stat-icon green">✓</span></div><strong id="statCorrect">0</strong><small>Questions answered correctly</small></article>
-          <article class="stat-card"><div class="stat-top"><span>Overall accuracy</span><span class="stat-icon purple">◎</span></div><strong id="statAccuracy">—</strong><small>Based on scored questions</small></article>
-          <article class="stat-card"><div class="stat-top"><span>Tests explored</span><span class="stat-icon amber">▤</span></div><strong id="statTests">0<span class="stat-total"> / 5</span></strong><small>Tests with a saved result</small></article>
+        <div class="stats-strip" aria-label="Learning statistics">
+          <span><strong id="statAttempted">0</strong> questions attempted</span>
+          <i>·</i>
+          <span><strong id="statCorrect">0</strong> correct</span>
+          <i>·</i>
+          <span><strong id="statAccuracy">—</strong> average accuracy</span>
+          <i>·</i>
+          <span><strong id="statTests">0<span class="stat-total"> / 5</span></strong> tests explored</span>
         </div>
 
         <div class="content-grid">
-          <section class="section-card continue-card">
+          <section class="section-card continue-card focal-module">
             <div class="section-heading"><div><div class="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>Continue your practice</h2></div><span class="mini-label">RECOMMENDED</span></div>
             <div class="continue-body"><div class="continue-symbol">01</div><div class="continue-copy"><h3 id="continueTitle">Test One</h3><p id="continueDescription">Start with a focused 40-question reasoning test.</p><div class="progress-track"><span id="continueProgress"></span></div><small id="continueMeta">40 questions · 90 min recommended</small></div></div>
             <div class="continue-actions"><button class="btn btn-primary" id="continueBtn">Open test <span>→</span></button><button class="btn btn-quiet" data-view="library">Browse all tests</button></div>
           </section>
-          <section class="section-card activity-card">
+          <section class="section-card activity-card side-rail">
             <div class="section-heading"><div><div class="eyebrow">YOUR JOURNEY</div><h2>Recent activity</h2></div><span class="muted-label">LOCAL HISTORY</span></div>
             <div id="recentActivity" class="activity-list"><div class="empty-state">Your completed sessions will appear here.</div></div>
           </section>
@@ -64,14 +67,14 @@
 
         <section class="library-preview">
           <div class="section-heading"><div><div class="eyebrow">THE QUESTION COLLECTION</div><h2>Choose your next challenge</h2></div><button class="text-link" data-view="library">View all tests <span>→</span></button></div>
-          <div class="test-card-grid compact" id="dashboardTests"></div>
+          <div class="test-list" id="dashboardTests"></div>
         </section>
       </section>
 
       <section class="view" id="view-library">
         <div class="page-intro"><div class="eyebrow">PRACTICE COLLECTION</div><h1>Test library</h1><p class="lead">Work through the book in order, or revisit a test to improve your understanding.</p></div>
         <div class="library-toolbar"><div><strong>Five tests available</strong><span> · 200 questions in the current collection</span></div><span class="availability"><i></i> More tests planned</span></div>
-        <div class="test-card-grid" id="allTests"></div>
+        <div class="test-list" id="allTests"></div>
       </section>
 
       <section class="view" id="view-test">
