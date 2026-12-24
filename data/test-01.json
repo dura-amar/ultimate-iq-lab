@@ -1,0 +1,552 @@
+{
+  "book": "The Ultimate IQ Test Book",
+  "authors": [
+    "Philip Carter",
+    "Ken Russell"
+  ],
+  "test_number": 1,
+  "title": "Test One",
+  "total_questions": 40,
+  "source": {
+    "question_pages_printed": "5–14",
+    "answer_pages_printed": "270–271",
+    "pdf_question_pages": "9–18",
+    "pdf_answer_pages": "273–274"
+  },
+  "questions": [
+    {
+      "n": 1,
+      "category": "diagrammatic",
+      "type": "image-choice",
+      "prompt": "Which piece below, when fitted into the piece on the left, will form a perfect square?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "B",
+      "explanation": "The answer key gives B.",
+      "visual": true
+    },
+    {
+      "n": 2,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "Which word in brackets is most opposite to the word in capitals? PROSCRIBE",
+      "options": [
+        "allow",
+        "stifle",
+        "promote",
+        "verify",
+        "indict"
+      ],
+      "answer": "allow",
+      "explanation": "Allow is the opposite of proscribe."
+    },
+    {
+      "n": 3,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "0, 1, 2, 4, 6, 9, 12, 16, ? What number should replace the question mark?",
+      "answer": "20",
+      "explanation": "Add 1, 1, 2, 2, 3, 3, 4, 4."
+    },
+    {
+      "n": 4,
+      "category": "numerical",
+      "type": "choice",
+      "prompt": "Which number is the odd one out?",
+      "options": [
+        "9678",
+        "4572",
+        "5261",
+        "5133",
+        "3527",
+        "6895",
+        "7768"
+      ],
+      "answer": "3527",
+      "explanation": "In the others, the sum of the first two digits equals the sum of the second two digits; for example, 5 + 2 = 6 + 1."
+    },
+    {
+      "n": 5,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "Isotherm is to temperature as isobar is to:",
+      "options": [
+        "atmosphere",
+        "wind",
+        "pressure",
+        "latitude",
+        "current"
+      ],
+      "answer": "pressure",
+      "explanation": "An isotherm relates to temperature; an isobar relates to pressure."
+    },
+    {
+      "n": 6,
+      "category": "numerical",
+      "type": "image-choice",
+      "prompt": "Which is the missing section?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "D",
+      "explanation": "Lines across proceed +1, +2, +3. Lines down proceed +3, +2, +1.",
+      "visual": true
+    },
+    {
+      "n": 7,
+      "category": "diagrammatic",
+      "type": "image-choice",
+      "prompt": "Which is the odd one out?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "C",
+      "explanation": "In all the others the black circle is connected to three white circles. In C it is connected to only two.",
+      "visual": true
+    },
+    {
+      "n": 8,
+      "category": "verbal",
+      "type": "paired-selection",
+      "prompt": "Identify two words (one from each set of brackets) that have a connection (analogy) with the words in capitals and relate to them in the same way. GRAM (energy, weight, scales); KNOT (water, rope, speed).",
+      "answer": [
+        "weight",
+        "speed"
+      ],
+      "explanation": "A gram is a unit of weight; a knot is a unit of speed."
+    },
+    {
+      "n": 9,
+      "category": "numerical",
+      "type": "diagram-entry",
+      "prompt": "Each number in the pyramid is the sum of the two numbers immediately below it. Fill in the pyramid with the missing numbers.",
+      "answer": {
+        "rows": [
+          [
+            7,
+            3,
+            5,
+            2,
+            9
+          ],
+          [
+            7,
+            16,
+            12,
+            12
+          ],
+          [
+            19,
+            28,
+            28
+          ],
+          [
+            56,
+            47
+          ],
+          [
+            103
+          ]
+        ]
+      },
+      "explanation": "Each number is the sum of the two numbers immediately below it.",
+      "visual": true
+    },
+    {
+      "n": 10,
+      "category": "diagrammatic",
+      "type": "image-choice",
+      "prompt": "Which is the odd one out?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "B",
+      "explanation": "The rest are the same figure rotated.",
+      "visual": true
+    },
+    {
+      "n": 11,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "How many minutes is it before 12 noon, if 48 minutes ago it was twice as many minutes past 9 am?",
+      "answer": "44 minutes",
+      "explanation": "12 noon less 44 minutes is 11:16; 48 minutes earlier is 10:28. 9 am plus 88 minutes (44 × 2) is 10:28."
+    },
+    {
+      "n": 12,
+      "category": "verbal",
+      "type": "word-chain",
+      "prompt": "Complete the five words below in such a way that the two letters that end the first word also start the second word, and the two letters that end the second word also start the third word etc. The same two letters that end the fifth word also start the first word, to complete the cycle.",
+      "clues": [
+        "** IV **",
+        "** OT **",
+        "** IC **",
+        "** NG **",
+        "** RA **"
+      ],
+      "answer": [
+        "SHIVER",
+        "EROTIC",
+        "ICICLE",
+        "LENGTH",
+        "THRASH"
+      ],
+      "explanation": "The completed cycle is SHIVER, EROTIC, ICICLE, LENGTH, THRASH."
+    },
+    {
+      "n": 13,
+      "category": "spatial",
+      "type": "odd-one-out",
+      "prompt": "Which is the odd one out? heptagon, triangle, hexagon, cube, pentagon",
+      "answer": "cube",
+      "explanation": "A cube is three-dimensional; the rest are two-dimensional figures."
+    },
+    {
+      "n": 14,
+      "category": "logical",
+      "type": "diagram-response",
+      "prompt": "Switch A turns lights 1 and 2 on/off or off/on. Switch B turns lights 2 and 4 on/off or off/on. Switch C turns lights 1 and 3 on/off or off/on. Switches C, A and B are thrown in turn with the result that Figure 1 turns into Figure 2. Which switch does not work at all?",
+      "answer": "Switch A",
+      "explanation": "Switch A is faulty.",
+      "visual": true
+    },
+    {
+      "n": 15,
+      "category": "diagrammatic",
+      "type": "image-choice",
+      "prompt": "Which is the missing tile?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "B",
+      "explanation": "In each line and column, each of the three rings is shaded black once.",
+      "visual": true
+    },
+    {
+      "n": 16,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "Which word in brackets is closest in meaning to the word in capitals? BRUNT (dull, edifice, impact, tawny, nonsense)",
+      "options": [
+        "dull",
+        "edifice",
+        "impact",
+        "tawny",
+        "nonsense"
+      ],
+      "answer": "impact",
+      "explanation": "Brunt means the main force or impact of something."
+    },
+    {
+      "n": 17,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "Which of the following is not an anagram of a type of food? PAST EIGHT; I CAN ROAM; WIN BOAR; CAN PEAK; COOL CHEAT",
+      "options": [
+        "PAST EIGHT",
+        "I CAN ROAM",
+        "WIN BOAR",
+        "CAN PEAK",
+        "COOL CHEAT"
+      ],
+      "answer": "WIN BOAR",
+      "explanation": "WIN BOAR does not form a type of food. The others form spaghetti, macaroni, pancake and chocolate."
+    },
+    {
+      "n": 18,
+      "category": "numerical",
+      "type": "visual-entry",
+      "prompt": "What number should replace the question mark?",
+      "answer": "4",
+      "explanation": "Looking across at the three circles, the number in the middle is the product of the two numbers in the same segment in the other two circles: 3 × 2 = 6, 7 × 3 = 21 and 4 × 4 = 16.",
+      "visual": true
+    },
+    {
+      "n": 19,
+      "category": "verbal",
+      "type": "word-path",
+      "prompt": "Work from square to adjacent square horizontally or vertically (but not diagonally) to spell out a 12-letter word. You must find the starting point, and provide the missing letters.",
+      "answer": "PROFESSIONAL",
+      "explanation": "The 12-letter word is PROFESSIONAL.",
+      "visual": true
+    },
+    {
+      "n": 20,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "How many lines appear below?",
+      "answer": "11",
+      "explanation": "The answer key gives 11.",
+      "visual": true
+    },
+    {
+      "n": 21,
+      "category": "diagrammatic",
+      "type": "image-choice",
+      "prompt": "Which is the missing tile?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "D",
+      "explanation": "In each line across and down, the arrows point in each of three directions: left, right and down. The number of arrows increases 1, 2, 3 in each row.",
+      "visual": true
+    },
+    {
+      "n": 22,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "6 7/8, 29/16, 55/8, 33/16, 43/8, ? What number should replace the question mark?",
+      "answer": "51/16",
+      "explanation": "There are two alternating sequences: −1¼ and +1¼."
+    },
+    {
+      "n": 23,
+      "category": "verbal",
+      "type": "visual-word-puzzle",
+      "prompt": "Work clockwise round the circles to spell out two eight-letter words that are synonyms. Each word commences in a different circle, and you must find the starting point of each. Every letter is used once each and all letters are consecutive.",
+      "answer": [
+        "LINGUIST",
+        "POLYGLOT"
+      ],
+      "explanation": "The two synonyms are linguist and polyglot.",
+      "visual": true
+    },
+    {
+      "n": 24,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "10, 30, 32, 96, 98, 294, 296, ?, ? What two numbers should replace the question marks?",
+      "answer": [
+        "888",
+        "890"
+      ],
+      "explanation": "The sequence progresses ×3, +2."
+    },
+    {
+      "n": 25,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "able, rot, son, king. Which word below shares a common feature with all the words above?",
+      "options": [
+        "line",
+        "sit",
+        "take",
+        "hope",
+        "night"
+      ],
+      "answer": "take",
+      "explanation": "All words can be prefixed with PAR to form another word: parable, parrot, parson, parking, partake."
+    },
+    {
+      "n": 26,
+      "category": "verbal",
+      "type": "paired-selection",
+      "prompt": "Identify two words (one from each set of brackets) that have a connection (analogy) with the words in capitals and relate to them in the same way. SEA (wet, swimmer, ship); SNOW (mountain, ice, skier).",
+      "answer": [
+        "swimmer",
+        "skier"
+      ],
+      "explanation": "A swimmer is associated with the sea; a skier is associated with snow."
+    },
+    {
+      "n": 27,
+      "category": "verbal",
+      "type": "entry",
+      "prompt": "Which word meaning LOCALITY becomes a word meaning TEMPO when a letter is removed?",
+      "answer": "place / pace",
+      "explanation": "Remove the letter L from PLACE to make PACE."
+    },
+    {
+      "n": 28,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "Alf has four times as many as Jim, and Jim has three times as many as Sid. Altogether they have 192. How many has each?",
+      "answer": {
+        "Alf": 144,
+        "Jim": 36,
+        "Sid": 12
+      },
+      "explanation": "Sid = 12, Jim = 3 × 12 = 36, Alf = 4 × 36 = 144."
+    },
+    {
+      "n": 29,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "Which is the only one of the following that is not an anagram of a word meaning out of this world? flow under; sexed Utah; enviable blue; icier blend",
+      "options": [
+        "flow under",
+        "sexed Utah",
+        "enviable blue",
+        "icier blend"
+      ],
+      "answer": "sexed Utah",
+      "explanation": "SEXED UTAH forms EXHAUSTED. The others form wonderful, unbelievable and incredible."
+    },
+    {
+      "n": 30,
+      "category": "logical",
+      "type": "entry",
+      "prompt": "A man has 53 socks in his drawer: 21 identical blue, 15 identical black and 17 identical red. The lights are fused and he is completely in the dark. How many socks must he take out to make 100 per cent certain he has a pair of black socks?",
+      "answer": "40",
+      "explanation": "With 38 socks it is possible to have taken all 21 blue and 17 red. Two more are needed to guarantee two black socks: 40."
+    },
+    {
+      "n": 31,
+      "category": "diagrammatic",
+      "type": "image-response",
+      "prompt": "Draw the missing figure in the above sequence.",
+      "answer": "The black dot moves up (then down) by one position at each stage.",
+      "explanation": "The black dot is moving up (then down) by one position at each stage.",
+      "visual": true
+    },
+    {
+      "n": 32,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "How many minutes is it before 12 noon if nine minutes ago it was twice as many minutes past 10 am?",
+      "answer": "37 minutes",
+      "explanation": "12 noon less 37 minutes is 11:23; nine minutes earlier is 11:14. 10 am plus 74 minutes is 11:14."
+    },
+    {
+      "n": 33,
+      "category": "verbal",
+      "type": "choice",
+      "prompt": "Which two words are closest in meaning? conclave, medley, theme, conglomeration, dissertation, augury",
+      "answer": [
+        "medley",
+        "conglomeration"
+      ],
+      "explanation": "A medley and a conglomeration are both mixtures or collections of varied things."
+    },
+    {
+      "n": 34,
+      "category": "verbal",
+      "type": "word-completion",
+      "prompt": "broke rage prose cute dared ? Which word is missing? palm hymn evil snow take",
+      "options": [
+        "palm",
+        "hymn",
+        "evil",
+        "snow",
+        "take"
+      ],
+      "answer": "evil",
+      "explanation": "Joined in pairs, the words form brokerage, prosecute and daredevil."
+    },
+    {
+      "n": 35,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "Find five consecutive numbers below that total 22. 7 3 9 6 4 1 3 7 9 3 5 4 1 7 6 5",
+      "answer": "93541",
+      "explanation": "The five consecutive digits are 9, 3, 5, 4 and 1; their total is 22."
+    },
+    {
+      "n": 36,
+      "category": "spatial",
+      "type": "image-choice",
+      "prompt": "To which hexagon below can a dot be added so that both dots then meet the same conditions as the two dots in the hexagon above?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": "D",
+      "explanation": "One dot appears in the triangle and one circle; the other dot appears in the triangle and three circles.",
+      "visual": true
+    },
+    {
+      "n": 37,
+      "category": "verbal",
+      "type": "visual-word-puzzle",
+      "prompt": "Find two words (4, 6) in this diagram. Letters are traced across the circle by chords. If the next letter is four letters or less away it will be found by tracing around the circumference. Clue: free flight.",
+      "answer": "HANG GLIDER",
+      "explanation": "The words are HANG GLIDER.",
+      "visual": true
+    },
+    {
+      "n": 38,
+      "category": "logical",
+      "type": "entry",
+      "prompt": "What letter is directly opposite the letter that is two letters away clockwise from the letter that is directly opposite the letter E?",
+      "answer": "G",
+      "explanation": "Following the opposite-letter and clockwise steps gives G.",
+      "visual": true
+    },
+    {
+      "n": 39,
+      "category": "numerical",
+      "type": "entry",
+      "prompt": "What number should replace the question mark?",
+      "answer": "0",
+      "explanation": "Reading the number lines from the top: 9 × 8 = 72; 72 × 8 = 576; 576 × 8 = 4608.",
+      "visual": true
+    },
+    {
+      "n": 40,
+      "category": "diagrammatic",
+      "type": "image-choice",
+      "prompt": "Which is the missing section?",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C",
+      "explanation": "Each opposite corner block of four squares is identical.",
+      "visual": true
+    }
+  ],
+  "validation": {
+    "status": "transcribed-with-answer-key",
+    "visual_question_numbers": [
+      1,
+      6,
+      7,
+      9,
+      10,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      31,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "visual_assets": "Pending extraction/cropping from source PDF pages. Text and keyed answers are recorded; diagram-based questions should not be presented as fully playable until their original figures are attached.",
+    "note": "The source answer key is transcribed. Question 9 answer is represented as the complete pyramid rows from the printed answer page. Some visual puzzles require the original figure for an unambiguous user interaction."
+  }
+}
