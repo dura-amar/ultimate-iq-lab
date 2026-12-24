@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="./assets/css/app.css">
 </head>
 <body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
       <a class="brand" href="#" data-view="dashboard" aria-label="IQ LAB home">
@@ -19,10 +20,10 @@
       </a>
       <div class="side-label">WORKSPACE</div>
       <nav class="side-nav" aria-label="Main navigation">
-        <button class="nav-link active" data-view="dashboard"><span class="nav-icon">▦</span>Overview</button>
-        <button class="nav-link" data-view="library"><span class="nav-icon">▤</span>Test library<span class="nav-count" id="navTestCount">5</span></button>
-        <button class="nav-link" data-view="flashcards"><span class="nav-icon">▣</span>Flashcards</button>
-        <button class="nav-link" data-view="topics"><span class="nav-icon">⌘</span>Study topics</button>
+        <button class="nav-link active" data-view="dashboard"><span class="nav-icon" aria-hidden="true">▦</span>Overview</button>
+        <button class="nav-link" data-view="library"><span class="nav-icon" aria-hidden="true">▤</span>Test library<span class="nav-count" id="navTestCount">5</span></button>
+        <button class="nav-link" data-view="flashcards"><span class="nav-icon" aria-hidden="true">▣</span>Flashcards</button>
+        <button class="nav-link" data-view="topics"><span class="nav-icon" aria-hidden="true">⌘</span>Study topics</button>
       </nav>
       <div class="sidebar-bottom">
         <div class="sidebar-note"><span class="note-dot"></span><div><strong>Personal study mode</strong><small>Your progress stays in this browser.</small></div></div>
@@ -30,9 +31,9 @@
       </div>
     </aside>
 
-    <main class="main-area">
+    <main class="main-area" id="mainContent" tabindex="-1">
       <header class="topbar">
-        <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <button class="mobile-menu" id="menuToggle" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
         <div class="breadcrumb"><span>Workspace</span><b>/</b><strong id="pageLabel">Overview</strong></div>
         <div class="topbar-right"><span class="status-pill"><i></i> STUDY SPACE</span><div class="avatar">IQ</div></div>
       </header>
